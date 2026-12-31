@@ -250,6 +250,74 @@
     .contact-details { display: flex; justify-content: center; flex-wrap: wrap; gap: 12px 28px; margin-top: 27px; color: var(--muted); font-size: 11px; }
     .contact-details span::before { content: "•"; color: var(--ocean); margin-right: 8px; }
 
+    .owner { padding: 105px 0 10px; }
+    .owner-grid {
+      display: grid;
+      grid-template-columns: .95fr 1.05fr;
+      gap: 54px;
+      align-items: center;
+    }
+    .owner-photo-wrap { position: relative; min-width: 0; }
+    .owner-photo {
+      width: 100%;
+      height: 520px;
+      object-fit: cover;
+      object-position: center 20%;
+      display: block;
+      border-radius: 10px;
+      box-shadow: var(--shadow);
+      filter: saturate(.85) contrast(.98);
+    }
+    .owner-badge {
+      position: absolute;
+      right: -18px;
+      bottom: 28px;
+      background: var(--white);
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      padding: 16px 20px;
+      box-shadow: 0 10px 28px rgba(31, 61, 57, .10);
+      color: var(--ocean-dark);
+    }
+    .owner-badge strong {
+      display: block;
+      font: 600 28px/1 var(--serif);
+      margin-bottom: 6px;
+      color: var(--ink);
+    }
+    .owner-badge span {
+      font-size: 9px;
+      font-weight: 700;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+      color: var(--muted);
+    }
+    .owner-content h2 { margin: 14px 0 14px; }
+    .owner-name {
+      margin: 0 0 18px;
+      color: var(--ocean-dark);
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: .04em;
+    }
+    .owner-content p {
+      max-width: 460px;
+      color: var(--muted);
+      font-size: 13px;
+      line-height: 1.9;
+      margin-bottom: 16px;
+    }
+    .owner-meta {
+      display: grid;
+      gap: 10px;
+      margin-top: 24px;
+      padding-top: 20px;
+      border-top: 1px solid var(--line);
+      max-width: 420px;
+    }
+    .owner-meta span { color: #556866; font-size: 12px; line-height: 1.7; }
+    .owner-meta strong { color: var(--ink); }
+
     footer { border-top: 1px solid var(--line); padding: 25px 0; }
     .footer-inner { display: flex; justify-content: space-between; align-items: center; gap: 20px; color: var(--muted); font-size: 10px; }
     .footer-brand { color: var(--ink); font-weight: 700; letter-spacing: .16em; }
@@ -282,6 +350,10 @@
       .hero-image { height: 390px; }
       .products { grid-template-columns: repeat(2, 1fr); gap: 30px 16px; }
       .story-content { padding: 45px 35px; }
+      .owner { padding: 80px 0 10px; }
+      .owner-grid { grid-template-columns: 1fr 1fr; gap: 28px; }
+      .owner-photo { height: 420px; }
+      .owner-badge { right: 12px; bottom: 14px; }
     }
     @media (max-width: 620px) {
       .container { width: min(100% - 36px, 520px); }
@@ -309,6 +381,11 @@
       .story { grid-template-columns: 1fr; }
       .story-photo { min-height: 280px; max-height: 330px; }
       .story-content { padding: 50px 25px; }
+      .owner { padding: 70px 0 5px; }
+      .owner-grid { grid-template-columns: 1fr; gap: 22px; }
+      .owner-photo { height: 360px; }
+      .owner-badge { right: 12px; bottom: 12px; padding: 14px 16px; }
+      .owner-badge strong { font-size: 24px; }
       .contact { padding: 75px 0; }
       .footer-inner { flex-direction: column; text-align: center; }
       .modal { grid-template-columns: 1fr; max-width: 430px; }
@@ -328,6 +405,7 @@
     <nav class="nav-links" aria-label="Main navigation">
       <a href="#collection">Collection</a>
       <a href="#story">Our vibe</a>
+      <a href="#owner">Owner</a>
       <a class="nav-call" href="tel:+8801XXXXXXXXX">Call the shop ↗</a>
     </nav>
   </header>
@@ -434,6 +512,30 @@
         <h2>Less rush.<br>More shoreline.</h2>
         <p>Whether you're here for a weekend escape or a long walk beside the waves, the right pair makes every step feel a little more like a holiday.</p>
         <a class="text-link" href="#contact">Come say hello ↗</a>
+      </div>
+    </section>
+
+    <section class="container owner" id="owner" aria-labelledby="owner-heading">
+      <div class="owner-grid">
+        <div class="owner-photo-wrap">
+          <img class="owner-photo" src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=900&q=85" alt="Portrait of Rafiq Hasan, owner of TIDELINE">
+          <div class="owner-badge">
+            <strong>5+</strong>
+            <span>Years by the sea</span>
+          </div>
+        </div>
+        <div class="owner-content">
+          <span class="section-kicker">Meet the owner</span>
+          <h2 id="owner-heading">The face behind<br>TIDELINE.</h2>
+          <p class="owner-name">Rafiq Hasan · Founder &amp; Owner</p>
+          <p>Born and raised near the shoreline of Cox's Bazar, Rafiq started TIDELINE with a simple idea: everyone deserves a comfortable pair of sandals for sunny days and salty breezes.</p>
+          <p>From helping locals pick their everyday favourites to welcoming travelers before a beach walk, he believes good footwear should feel easy, friendly, and made for the coast.</p>
+          <div class="owner-meta">
+            <span><strong>Based in:</strong> Cox's Bazar, Bangladesh</span>
+            <span><strong>Favourite pair:</strong> Shoreline Slide</span>
+            <span><strong>Shop motto:</strong> “Walk easy, feel free.”</span>
+          </div>
+        </div>
       </div>
     </section>
 
